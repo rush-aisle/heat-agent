@@ -61,14 +61,24 @@ int main(int argc, char* argv[])
 
     double t = steps * dt;
     double worst = 0;
+    bool blewUp = false;
     for (int i = 1; i <= n; i++)
     {
         for (int j = 1; j <= n; j++)
         {
+            if(!std::isfinite(u[i * W + j])) 
+            {
+                blewUp = true;
+            }
             double exact = std::sin(PI * i * h) * std::sin(PI * j * h) * std::exp(-2 * PI * PI * t);
             worst = std::max(worst, std::fabs(u[i * W + j] - exact));
         }
+        if (blewUp) 
+        {
+            worst = -1;
+        }
     }
+
     std::cout << "time " << t << ", biggest error " << worst << std::endl;
     std::cout << "the loop took " << elapsed.count() << " seconds" << std::endl;
 }
