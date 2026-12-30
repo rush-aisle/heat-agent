@@ -32,6 +32,14 @@ int main(int argc, char* argv[])
             n = std::stoi(argv[2]);
         }
     }
+    if (argc >= 5)
+    {
+        std::string flag2 = argv[3];
+        if (flag2 == "--steps")
+        {
+            steps = std::stoi(argv[4]);
+        }
+    }
     double h = 1.0 / (n + 1);
     double dt = r * h * h;
     int W = n + 2;
