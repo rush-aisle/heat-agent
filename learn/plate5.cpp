@@ -35,6 +35,10 @@ int main(int argc, char* argv[])
         {
             steps = std::stoi(argv[a+1]);
         }
+        else if (flag == "--r")
+        {
+            r = std::stod(argv[a+1]);
+        }
     }
     double h = 1.0 / (n + 1);
     double dt = r * h * h;
