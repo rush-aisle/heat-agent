@@ -24,20 +24,16 @@ int main(int argc, char* argv[])
     int n = 1024;
     double r = 0.2;
     int steps = 100;
-    if (argc >= 3)
+    for (int a = 1; a + 1 < argc; a += 2)
     {
-        std::string flag = argv[1];
+        std::string flag = argv[a];
         if (flag == "--n")
         {
-            n = std::stoi(argv[2]);
+            n = std::stoi(argv[a+1]);
         }
-    }
-    if (argc >= 5)
-    {
-        std::string flag2 = argv[3];
-        if (flag2 == "--steps")
+        else if (flag == "--steps")
         {
-            steps = std::stoi(argv[4]);
+            steps = std::stoi(argv[a+1]);
         }
     }
     double h = 1.0 / (n + 1);
