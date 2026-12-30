@@ -80,6 +80,10 @@ int main(int argc, char* argv[])
         }
     }
 
-    std::cout << "time " << t << ", biggest error " << worst << std::endl;
-    std::cout << "the loop took " << elapsed.count() << " seconds" << std::endl;
+    std::cout << "{\"n\": " << n
+              << ", \"r\": " << r
+              << ", \"steps\": " << steps
+              << ", \"seconds\": " << elapsed.count()
+              << ", \"linf\": " << worst
+              << "}" << std::endl;
 }
