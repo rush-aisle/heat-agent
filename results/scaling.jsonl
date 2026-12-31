@@ -1,0 +1,12 @@
+{"n": 2048, "threads": 1, "r": 0.2, "steps": 100, "seconds": 0.152976, "linf": 2.57872e-11}
+{"n": 2048, "threads": 1, "r": 0.2, "steps": 100, "seconds": 0.131765, "linf": 2.57872e-11}
+{"n": 2048, "threads": 1, "r": 0.2, "steps": 100, "seconds": 0.135088, "linf": 2.57872e-11}
+{"n": 2048, "threads": 2, "r": 0.2, "steps": 100, "seconds": 0.0704987, "linf": 2.57872e-11}
+{"n": 2048, "threads": 2, "r": 0.2, "steps": 100, "seconds": 0.0724374, "linf": 2.57872e-11}
+{"n": 2048, "threads": 2, "r": 0.2, "steps": 100, "seconds": 0.073429, "linf": 2.57872e-11}
+{"n": 2048, "threads": 4, "r": 0.2, "steps": 100, "seconds": 0.0462124, "linf": 2.57872e-11}
+{"n": 2048, "threads": 4, "r": 0.2, "steps": 100, "seconds": 0.0444149, "linf": 2.57872e-11}
+{"n": 2048, "threads": 4, "r": 0.2, "steps": 100, "seconds": 0.046546, "linf": 2.57872e-11}
+{"n": 2048, "threads": 8, "r": 0.2, "steps": 100, "seconds": 0.0268358, "linf": 2.57872e-11}
+{"n": 2048, "threads": 8, "r": 0.2, "steps": 100, "seconds": 0.0280728, "linf": 2.57872e-11}
+{"n": 2048, "threads": 8, "r": 0.2, "steps": 100, "seconds": 0.0269316, "linf": 2.57872e-11}

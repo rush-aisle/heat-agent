@@ -4,6 +4,7 @@
 #include <vector>
 #include <chrono>
 #include <string>
+#include <omp.h>
 
 void oneStep(const std::vector<double>& oldPlate, std::vector<double>& newPlate, int n, double r)
 {
@@ -81,6 +82,7 @@ int main(int argc, char* argv[])
     }
 
     std::cout << "{\"n\": " << n
+              << ", \"threads\": " << omp_get_max_threads()
               << ", \"r\": " << r
               << ", \"steps\": " << steps
               << ", \"seconds\": " << elapsed.count()
